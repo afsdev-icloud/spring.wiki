@@ -1,6 +1,4 @@
-Welcome to the Spring(Framework)!
-
-# 備忘録
+Welcome to the Spring!
 
 * [Spring Framework](Spring_Framework)
 
